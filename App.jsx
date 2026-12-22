@@ -1,10 +1,9 @@
 import React, { useState } from "react";
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 
-import Home from "./components/Home.jsx";
-import FoodOrder from "./components/FoodOrder.jsx";
-import OrderList from "./components/OrderList.jsx";
-
+import Home from "./Home.jsx";
+import FoodOrder from "./FoodOrder.jsx";
+import OrderList from "./OrderList.jsx";
 import "./App.css";
 
 function App() {
